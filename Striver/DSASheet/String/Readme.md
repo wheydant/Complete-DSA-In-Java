@@ -32,4 +32,4 @@
 
 	More Optimize Solution - [Video](https://www.youtube.com/watch?v=V-sEwsca1ak) Crazy and confusing
 
-	![alt text](<AISelect_20260610_095758_Samsung Notes.jpg>)
+	![alt text](<Screenshot_20260611_084331_Samsung capture.jpg>)
