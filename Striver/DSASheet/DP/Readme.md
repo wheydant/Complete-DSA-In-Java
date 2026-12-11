@@ -79,3 +79,57 @@ https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet
 30. [X][Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
 
 31. [X][Print Longest Increasing Subsequence](https://takeuforward.org/practice/dsa/print-longest-increasing-subsequence)
+
+32. [X][Largest Divisible Subset](https://leetcode.com/problems/largest-divisible-subset/description/)
+
+Very Nice Explanation and Complexity analysis [Neetcode](https://www.youtube.com/watch?v=O-aXzrDB49w)
+
+>**Note :** List can be appended direct `[1, 2] + [3, 4]`. To traverse from n -> 0 `for i in reversed(range(n)):`
+
+33. [X][Longest String Chain](https://leetcode.com/problems/longest-string-chain/description/)
+
+34. [X][Longest Bitonic Subsequence](https://takeuforward.org/practice/dsa/longest-bitonic-subsequence?tab=submissions)
+
+35. [X][Number of Longest Increasing Subsequence](https://leetcode.com/problems/number-of-longest-increasing-subsequence/submissions/2205613423/)
+
+## DP on String
+
+36. [X][Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
+
+37. [X][Longest common substring](https://takeuforward.org/practice/dsa/longest-common-substring)
+
+38. [X][Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/description/)
+
+39. [X][Minimum Insertion Steps To Make A String Palindrome](https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/description/)
+
+40. [X][Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings/description/)
+
+41. [X][Shortest Common Supersequence](https://leetcode.com/problems/shortest-common-supersequence/description/)
+
+42. [X][Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/description/)
+
+43. [X][Edit Distance](https://leetcode.com/problems/edit-distance/description/)
+
+44. [X][Wildcard Matching](https://leetcode.com/problems/wildcard-matching/description/)
+
+45. [X][Word Break](https://leetcode.com/problems/word-break/description/)
+
+>**Note :** Very different solution
+
+46. [ ][Count Palindromic Subsequences](https://leetcode.com/problems/count-palindromic-subsequences/description/)
+
+## MCM
+
+47. [X][Matrix chain multiplication](https://takeuforward.org/practice/dsa/matrix-chain-multiplication)
+
+48. [X][Burst Balloons](https://leetcode.com/problems/burst-balloons/description/)
+
+49. [X][Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/description/)
+
+>**Notes :** Weird solution Precompute Palindromes
+
+50. [X][Partition Array for Maximum Sum](https://leetcode.com/problems/partition-array-for-maximum-sum/description/)
+
+51. [X][Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/)
+
+52. [X][Parsing A Boolean Expression](https://leetcode.com/problems/parsing-a-boolean-expression/description/)
